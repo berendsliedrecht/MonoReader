@@ -16,13 +16,14 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import com.berend.rssreader.ui.ArticleScreen
 import com.berend.rssreader.ui.ArticlesScreen
 import com.berend.rssreader.ui.FeedsScreen
+import com.berend.rssreader.ui.systemTypography
 import com.mudita.mmd.ThemeMMD
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContent {
-            ThemeMMD {
+            ThemeMMD(typography = systemTypography) {
                 ReaderApp()
             }
         }
